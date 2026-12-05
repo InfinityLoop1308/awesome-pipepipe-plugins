@@ -21,6 +21,8 @@ A community-curated list of third-party plugins for [PipePipe](https://github.co
 | Plugin | Description | Author | Source |
 | ------ | ----------- | ------ | ------ |
 | Twitch | Provides access to Twitch, the well-known streaming service | Jonas Mohr | https://github.com/MohrJonas/TwitchPipePipePlugin |
+| PMVHaven (NSFW, 18+) | Browse, search and play videos from PMVHaven | mukunaa | https://github.com/mukunaa/NSFW-PipePipe-Plugins-Source |
+| PornHub (NSFW, 18+) | Browse, search and play videos from PornHub | mukunaa | https://github.com/mukunaa/NSFW-PipePipe-Plugins-Source |
 
 The official plugins live in a separate, built-in repository and do not need to be added.
 

@@ -16,6 +16,36 @@
       "publicKey": "BHXTB1DqhMt9/MVbz63M5/YPOkEtuDPh72ueB4DqUsc=",
       "description": "Provides access to Twitch, the well-known streaming service",
       "nsfw": false
+    },
+    {
+      "pluginId": "io.github.mukunaa.pmvhaven",
+      "name": "PMVHaven",
+      "versionCode": 14,
+      "versionName": "1.3.4",
+      "apiVersion": "1.0",
+      "author": "mukunaa",
+      "package": "https://github.com/mukunaa/NSFW-PipePipe-Plugins/releases/download/pmvhaven-1.3.4/pmvhaven-14.ppp",
+      "source": "https://github.com/mukunaa/NSFW-PipePipe-Plugins-Source",
+      "sha256": "486534e7b6a1ec2039639f7d990728098e84804dc8b0437dcc48630e88317d53",
+      "signature": "CBBvEGvMkkaEXXCjjDtyTbJFgHBjfHggJBif0LBn6UjhcKDJMwi9j+O3dKumYzExZfZq3Op3/guxHwFJjbEkCw==",
+      "publicKey": "ytyCtclgotbS02iCtYD0cxPuKscI7hBWIaKtXOwXpQQ=",
+      "description": "Browse, search and play videos from PMVHaven, with the site filters, uploader pages, comments and related videos. Search words: tag:x model:\"a b\" creator:x artist:x song:x, with a leading minus to exclude. Adult content (18+).",
+      "nsfw": true
+    },
+    {
+      "pluginId": "io.github.mukunaa.pornhub",
+      "name": "PornHub",
+      "versionCode": 13,
+      "versionName": "0.6.1",
+      "apiVersion": "1.0",
+      "author": "mukunaa",
+      "package": "https://github.com/mukunaa/NSFW-PipePipe-Plugins/releases/download/pornhub-0.6.1/pornhub-13.ppp",
+      "source": "https://github.com/mukunaa/NSFW-PipePipe-Plugins-Source",
+      "sha256": "c162ae6d43624d9743d6241a6133485c8d599861bd7cd8c9bf1cef7aeda9a6c9",
+      "signature": "T0fST/mB7W9YRYOIB0WRvCjq3fqTCTPiUI9+JjDBMVit67XCBamW1GjG4w9pely+i3jiHobya5R0ky1OOqtjAw==",
+      "publicKey": "ytyCtclgotbS02iCtYD0cxPuKscI7hBWIaKtXOwXpQQ=",
+      "description": "Browse, search and play videos, with uploader pages and related videos. Adult content (18+). Real age verification is never bypassed.",
+      "nsfw": true
     }
   ]
 }
