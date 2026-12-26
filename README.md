@@ -28,7 +28,9 @@ The official plugins live in a separate, built-in repository and do not need to 
 
 ## Submit your plugin
 
-1. Build and sign your plugin. See the [plugin template](https://github.com/InfinityLoop1308/PipePipePluginTemplate) for the package format.
+New to plugin development? Start with the [PipePipe plugin guide](https://priveetee.github.io/Docs-PipePipe/plugin-guide/) and the [plugin template](https://github.com/InfinityLoop1308/PipePipePluginTemplate).
+
+1. [Build, test and sign your plugin](https://priveetee.github.io/Docs-PipePipe/plugin-guide/testing.html).
 2. Host the `.ppp` package somewhere stable (for example a GitHub release asset).
 3. Open a pull request that:
    - adds an entry to `index.json`
