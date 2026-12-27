@@ -23,6 +23,7 @@ A community-curated list of third-party plugins for [PipePipe](https://github.co
 | Twitch | Provides access to Twitch, the well-known streaming service | Jonas Mohr | https://github.com/MohrJonas/TwitchPipePipePlugin |
 | PMVHaven (NSFW, 18+) | Browse, search and play videos from PMVHaven | mukunaa | https://github.com/mukunaa/NSFW-PipePipe-Plugins-Source |
 | PornHub (NSFW, 18+) | Browse, search and play videos from PornHub | mukunaa | https://github.com/mukunaa/NSFW-PipePipe-Plugins-Source |
+| Tiny Tiny RSS | Unread YouTube videos from Tiny Tiny RSS as subscriptions | P6g9YHK6 | https://github.com/P6g9YHK6/pipepipe-ttrss |
 
 The official plugins live in a separate, built-in repository and do not need to be added.
 

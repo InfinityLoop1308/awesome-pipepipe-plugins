@@ -46,6 +46,21 @@
       "publicKey": "ytyCtclgotbS02iCtYD0cxPuKscI7hBWIaKtXOwXpQQ=",
       "description": "Browse, search and play videos, with uploader pages and related videos. Adult content (18+). Real age verification is never bypassed.",
       "nsfw": true
+    },
+    {
+      "pluginId": "io.github.p6g9yhk6.ttrss",
+      "name": "Tiny Tiny RSS",
+      "versionCode": 6,
+      "versionName": "1.0.0",
+      "apiVersion": "1.3",
+      "author": "P6g9YHK6",
+      "package": "https://github.com/P6g9YHK6/pipepipe-ttrss/releases/download/v1.0.0/pipepipe-ttrss-6.ppp",
+      "source": "https://github.com/P6g9YHK6/pipepipe-ttrss",
+      "sha256": "b76879f49a5b7f29031e2266d4e0ef498540bdeb1bbfaf233948a41366d0aec0",
+      "signature": "6HOWnUBalveKKybyUDg86SXFoQ0x7Q2HdRxaOEy1XFNv5r0LniOBQ4+kgP4GA5EcBkxsIR2K0lBiGppqAoxhDw==",
+      "publicKey": "g+CZjguvmwCWOjEdMWgRhQf5uL0g9rI6TLP9Ht1+9YM=",
+      "description": "Unread YouTube videos from Tiny Tiny RSS as PipePipe subscriptions.",
+      "nsfw": false
     }
   ]
 }
